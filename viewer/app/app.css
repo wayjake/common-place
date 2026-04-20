@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-serif: "Fraunces", ui-serif, Georgia, Cambria, "Times New Roman",
+    Times, serif;
+
+  --color-ink: #0e2458;
+  --color-ink-soft: #1f356f;
+  --color-accent: #c40f65;
+  --color-accent-soft: #e24e90;
+  --color-mint: #56b196;
+  --color-cream: #efede7;
+  --color-cream-warm: #f7f5ef;
+  --color-stone: #8a857a;
+  --color-amber-warm: #c4782a;
+}
+
+html,
+body {
+  @apply bg-cream-warm dark:bg-gray-950 text-ink dark:text-gray-100;
+
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+  }
+}
