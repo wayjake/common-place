@@ -1,8 +1,14 @@
 import { data, Link } from "react-router";
 import { Markdown } from "~/components/markdown";
+import { OnScreenView } from "~/components/on-screen-view";
 import { PageHeader } from "~/components/page-header";
+import { ScriptView } from "~/components/script-view";
+import { SlidesView } from "~/components/slides-view";
 import { getDay, listDays, stripFirstHeading } from "~/lib/content";
 import { getGraphForContent } from "~/lib/graph";
+import { extractOnScreen } from "~/lib/on-screen";
+import { extractScript } from "~/lib/script";
+import { extractSlides } from "~/lib/slides";
 import { getSuggestionsForDay } from "~/lib/suggestions";
 import { getTenant } from "~/lib/tenants";
 import type { Route } from "./+types/day";
@@ -19,9 +25,16 @@ export async function loader({ params }: Route.LoaderArgs) {
   if (!day) throw data("Day not found", { status: 404 });
   const all = listDays(tenant.slug);
   const i = all.findIndex((d) => d.slug === params.slug);
+  const afterScript = extractScript(day.body);
+  const afterSlides = extractSlides(afterScript.body);
+  const afterOnScreen = extractOnScreen(afterSlides.body);
   return {
     tenant,
-    ...day,
+    body: afterOnScreen.body,
+    meta: day.meta,
+    script: afterScript.script,
+    slides: afterSlides.slides,
+    onScreen: afterOnScreen.onScreen,
     prev: i > 0 ? all[i - 1] : null,
     next: i >= 0 && i < all.length - 1 ? all[i + 1] : null,
     suggestions: getSuggestionsForDay(tenant.slug, params.slug),
@@ -30,7 +43,8 @@ export async function loader({ params }: Route.LoaderArgs) {
 }
 
 export default function Day({ loaderData }: Route.ComponentProps) {
-  const { tenant, body, meta, prev, next, graph } = loaderData;
+  const { tenant, body, meta, script, slides, onScreen, prev, next, graph } =
+    loaderData;
   return (
     <>
       <PageHeader
@@ -39,6 +53,21 @@ export default function Day({ loaderData }: Route.ComponentProps) {
         themes={graph.themes}
         references={graph.references}
       />
+      {onScreen && (
+        <OnScreenView
+          text={onScreen}
+          imageHref={`/${tenant.slug}/day/${meta.slug}/on-screen.png`}
+          imageName={(variant) =>
+            `${meta.slug}-7-second-post-${variant}.png`
+          }
+          videoHref={`/${tenant.slug}/day/${meta.slug}/on-screen.mp4`}
+          videoName={(variant) =>
+            `${meta.slug}-7-second-post-${variant}.mp4`
+          }
+        />
+      )}
+      {slides && <SlidesView slides={slides} />}
+      {script && <ScriptView beats={script} />}
       <Markdown>{stripFirstHeading(body)}</Markdown>
       <nav className="mt-16 pt-8 border-t border-gray-200 dark:border-gray-800 flex justify-between text-sm">
         {prev ? (

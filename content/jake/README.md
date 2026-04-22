@@ -20,7 +20,7 @@ All sentence case (except titles). No em dashes in prose (labels excepted). No c
 
 ## Structure overview
 
-Every reel uses the same 5-part framework: their problem, the teach, your proof, open loop, tangible takeaway. Through-line: *you're not behind; here's the shape.*
+Every reel follows the same 4-part framework: their problem, the teach, your proof, tangible takeaway. No open loops, no "watch for tomorrow." If the content is good, people follow on their own. Through-line: *you're not behind; here's the shape.*
 
 ## Weeks
 

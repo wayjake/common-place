@@ -10,7 +10,7 @@
 3. 2. deploy means "put it somewhere the internet can reach." your laptop is not the internet. until it lives on a server somewhere else, nobody can use it. that's the whole gap between "it works on my machine" and a product.
 4. 3. AI writes good code, bad systems. it'll nail a single function. it gets confused about how ten files should fit together. that's your job as the product person. hold the shape. it fills in the details.
 5. none of these are technical, really. they're the map. once you can see the map, the prompts get way easier to write because you actually know what you're asking for.
-6. save this. tomorrow i'll tell you why you're probably not as late as you think you are.
+6. save this one. next time you sit down to build, come back to the map before you touch a prompt.
 
 ## Caption
 

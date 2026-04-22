@@ -24,10 +24,6 @@ you've been tweaking the same feature for two weeks. you keep adding polish that
 
 i shipped a tool last month that was ugly, missing two features i wanted, and had a bug i knew about. i sent it to five people. three of them used it. two of them told me what to fix next. that was worth more than the month i would have spent finishing it alone.
 
-## Open loop
-
-tomorrow i'll share the five questions i actually ask myself before i send that first DM. none of them are technical.
-
 ## Tangible takeaway
 
 pick a thing you've been polishing. set a timer for one hour. at the end, send it to one person with the one sentence. see what they say.
@@ -35,3 +31,31 @@ pick a thing you've been polishing. set a timer for one hour. at the end, send i
 ## Caption
 
 most of the shipping advice online is for people who already ship. it's too aggressive if you're just starting. "ship fridays, fix mondays" is not the rhythm i'd give a product person on day one. the rhythm is: ship as soon as one human could use the one thing. that's the whole game early on.
+
+## Script
+
+### Hook — 0:00-0:05
+
+**Shot**: face-on, natural light
+**On-screen**: "is this ready?"
+**Spoken**: the most dangerous question a non-dev builder asks is "is this ready?" here's the bar i use instead.
+
+### Problem — 0:05-0:15
+
+**Shot**: face-on, brief cut to a screen with a half-finished feature
+**Spoken**: you've been tweaking the same feature for two weeks. polishing feels like progress. meanwhile, zero humans have touched the thing.
+
+### Teach — 0:15-0:38
+
+**Shot**: face-on; text overlay on "solves the one thing" and "thirty seconds, no cringing"
+**Spoken**: ready is a trap. it's a feeling that keeps moving. i use two questions. does it solve the one thing you said it would. and would you walk a stranger through it in thirty seconds without cringing. if both are yes, ship.
+
+### Proof — 0:38-0:52
+
+**Shot**: 3-second b-roll of a DM being sent on a phone, back to face for the punchline
+**Spoken**: last month i shipped a tool that was ugly, missing two features, and had a known bug. i sent it to five people. three used it. two told me what to fix next. worth more than a month alone.
+
+### Takeaway — 0:52-0:60
+
+**Shot**: face-on, close
+**Spoken**: pick the thing you've been polishing. set a timer for one hour. send it to one person. see what they say.

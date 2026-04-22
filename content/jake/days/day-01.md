@@ -22,10 +22,6 @@ shipping isn't a skill gap. it's a finishing gap. and finishing has always been 
 
 i went to school for software because i couldn't afford to hire anyone to build my ideas. i've been shipping products for years, and i still have a graveyard of half-finished ones. the new tools didn't fix that for me either. what fixed it was understanding the shape of what i was building before i started typing.
 
-## Open loop
-
-tomorrow i'll break down three shapes every non-dev builder should understand before they touch any AI tool. they're not technical. they're just the map.
-
 ## Tangible takeaway
 
 stop measuring yourself against demos. pick the one idea you keep coming back to and write down, in one sentence, what it actually does for a human. that's day one. the rest is just steps.
@@ -33,3 +29,31 @@ stop measuring yourself against demos. pick the one idea you keep coming back to
 ## Caption
 
 there's no AI wave you're missing. there's a finishing problem, and there always has been. i'm going to spend the next few weeks showing you what i wish someone had shown me before i spent four years in school for this.
+
+## Script
+
+### Hook — 0:00-0:05
+
+**Shot**: face-on, warm light
+**On-screen**: "everyone thinks they're behind on AI coding"
+**Spoken**: everyone thinks they're behind on AI coding. let me show you the scoreboard.
+
+### Problem — 0:05-0:15
+
+**Shot**: face-on, quick cut to a phone scrolling demos
+**Spoken**: you open your phone, see three AI demos before breakfast, and walk away feeling ten years late. like there's a wave and you missed it.
+
+### Teach — 0:15-0:35
+
+**Shot**: face-on; big "10% / 90%" text overlay on "ninety percent"
+**Spoken**: here's the math. before AI, maybe ten percent of coders were actually shipping things. after AI, basically the same. it's not a skill gap, it's a finishing gap. and finishing has always been rare. you're not behind. you're in the ninety percent, with almost everyone.
+
+### Proof — 0:35-0:48
+
+**Shot**: 3-second b-roll of a live URL or a terminal, back to face for the punchline
+**Spoken**: i went to school for software because i couldn't afford to hire anyone to build my ideas. i still have a graveyard of half-finished projects. the new tools didn't fix that for me. what fixed it was understanding the shape of what i was building.
+
+### Takeaway — 0:48-0:55
+
+**Shot**: face-on, close
+**Spoken**: pick the one idea you keep coming back to. in one sentence, write what it does for a human. that's day one.
