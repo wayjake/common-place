@@ -1,14 +1,21 @@
 import { Link } from "react-router";
+import { EditableTextarea } from "./editable";
 
 // The preview card is a calm cousin of the actual download — static words,
 // same navy canvas, same drop shadow. The *real* fireworks (jittered words,
 // upload compositing) live behind the export button.
+//
+// ✏️ when onChange is passed, the card becomes editable: double-click the
+// words to swap in a textarea. single source of truth still lives upstream
+// — we just bubble the new string up and let the day route reassemble.
 export function OnScreenView({
   text,
   exportTo,
+  onChange,
 }: {
   text: string;
   exportTo: string;
+  onChange?: (next: string) => void;
 }) {
   if (!text) return null;
   return (
@@ -32,12 +39,29 @@ export function OnScreenView({
         >
           7s
         </span>
-        <p
-          className="font-serif text-xl sm:text-2xl text-cream leading-snug"
-          style={{ textShadow: "0 2px 10px rgba(0,0,0,0.55)" }}
-        >
-          {text}
-        </p>
+        {onChange ? (
+          <EditableTextarea
+            value={text}
+            onChange={onChange}
+            displayClassName="font-serif text-xl sm:text-2xl text-cream leading-snug"
+            editorClassName="font-serif text-xl sm:text-2xl text-cream leading-snug bg-ink/80 border-cream/30 text-center"
+            minRows={3}
+          >
+            <p
+              className="font-serif text-xl sm:text-2xl text-cream leading-snug"
+              style={{ textShadow: "0 2px 10px rgba(0,0,0,0.55)" }}
+            >
+              {text}
+            </p>
+          </EditableTextarea>
+        ) : (
+          <p
+            className="font-serif text-xl sm:text-2xl text-cream leading-snug"
+            style={{ textShadow: "0 2px 10px rgba(0,0,0,0.55)" }}
+          >
+            {text}
+          </p>
+        )}
       </div>
     </section>
   );
