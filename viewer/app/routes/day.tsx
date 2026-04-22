@@ -1,4 +1,4 @@
-import { data, Link } from "react-router";
+import { data, Link, Outlet } from "react-router";
 import { Markdown } from "~/components/markdown";
 import { OnScreenView } from "~/components/on-screen-view";
 import { PageHeader } from "~/components/page-header";
@@ -56,14 +56,7 @@ export default function Day({ loaderData }: Route.ComponentProps) {
       {onScreen && (
         <OnScreenView
           text={onScreen}
-          imageHref={`/${tenant.slug}/day/${meta.slug}/on-screen.png`}
-          imageName={(variant) =>
-            `${meta.slug}-7-second-post-${variant}.png`
-          }
-          videoHref={`/${tenant.slug}/day/${meta.slug}/on-screen.mp4`}
-          videoName={(variant) =>
-            `${meta.slug}-7-second-post-${variant}.mp4`
-          }
+          exportTo={`/${tenant.slug}/day/${meta.slug}/export`}
         />
       )}
       {slides && <SlidesView slides={slides} />}
@@ -91,6 +84,9 @@ export default function Day({ loaderData }: Route.ComponentProps) {
           <span />
         )}
       </nav>
+      {/* 🚪 when /export is active, this fills with the download modal.
+          otherwise it's a no-op — day stays mounted either way. */}
+      <Outlet />
     </>
   );
 }
